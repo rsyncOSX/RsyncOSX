@@ -15,7 +15,6 @@ Native macOS applications for file synchronization, photo culling, and private o
 [![GitHub license](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/rsyncOSX/RsyncUI/blob/main/Licence.MD)
 ![GitHub Releases](https://img.shields.io/github/downloads/rsyncosx/RsyncUI/v3.6.0/total)
 ![GitHub Releases](https://img.shields.io/github/downloads/rsyncosx/RsyncUI/v3.5.0/total)
-![GitHub Releases](https://img.shields.io/github/downloads/rsyncosx/RsyncUI/v3.1.0/total)
 [![GitHub issues](https://img.shields.io/github/issues/rsyncOSX/RsyncUI)](https://github.com/rsyncOSX/RsyncUI/issues)
 
 A native SwiftUI interface for [`rsync`](https://github.com/WayneD/rsync) that makes synchronization tasks easier to configure, organize, and schedule. RsyncUI configures and runs `rsync`; all file synchronization is performed by `rsync` itself.
@@ -26,7 +25,7 @@ A native SwiftUI interface for [`rsync`](https://github.com/WayneD/rsync) that m
 brew install --cask rsyncui
 ```
 
-Requires **macOS Sonoma or later.** The latest release is [v3.5.0](https://github.com/rsyncOSX/RsyncUI/releases), released November 21, 2026. RsyncUI is signed and notarized by Apple. 
+Requires **macOS Sonoma or later.** The latest release is [v3.6.0](https://github.com/rsyncOSX/RsyncUI/releases), released December 8, 2026. RsyncUI is signed and notarized by Apple. 
 
 ![RsyncUI synchronization interface](images/rsyncui.png)
 
